@@ -1,0 +1,9 @@
+## enviroment variable:
+
+MONGO_URL
+
+CLOUD_NAME
+CLOUD_API_KEY
+CLOUD_API_SECRET
+
+SESSION_SECRET
