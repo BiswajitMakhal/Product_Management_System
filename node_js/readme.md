@@ -1,8 +1,10 @@
 ## enviroment variable:
 
+## MongoUrl:
 MONGO_URL
 
-CLOUD_NAME
-CLOUD_API_KEY
-CLOUD_API_SECRET
+## cloudinary:
+CLOUD_NAME,
+CLOUD_API_KEY,
+CLOUD_API_SECRET,
 
